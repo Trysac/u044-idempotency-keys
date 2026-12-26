@@ -38,7 +38,6 @@ Not defended:
 ## Dependencies
 
 - The library has no runtime dependencies. Development dependencies are limited to the toolchain listed in [STACK.md](STACK.md).
-- Dependabot opens weekly updates for npm packages and GitHub Actions.
 - The generated `package-lock.json` is committed so installs are reproducible.
 
 ## Code

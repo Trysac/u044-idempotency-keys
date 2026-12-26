@@ -27,7 +27,7 @@ Vitest with coverage (80 % minimum for lines, branches, functions and statements
 | `test/` | Vitest suites, one `*.test.ts` per source module. |
 | `scripts/` | Gate runner (`check.mjs`) and docs check (`check-docs.mjs`). Factory-owned. |
 | `docs/` | Architecture, testing, security, project record, stack and decision records. |
-| `.github/` | CI wrapper and Dependabot. Factory-owned. |
+| `.github/` | CI wrapper. Factory-owned. |
 | `fabrica.json` | Install and check commands used by the factory. Factory-owned. |
 | `docs-manifest.json` | Documentation files the docs check requires. Factory-owned. |
 
